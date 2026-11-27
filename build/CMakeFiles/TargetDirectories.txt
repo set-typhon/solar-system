@@ -1,0 +1,3 @@
+/mnt/c/Users/Admin/source/repos/CompGraph_3/CompGraph_3/solar_system_project/build/CMakeFiles/SolarSystem.dir
+/mnt/c/Users/Admin/source/repos/CompGraph_3/CompGraph_3/solar_system_project/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/Admin/source/repos/CompGraph_3/CompGraph_3/solar_system_project/build/CMakeFiles/rebuild_cache.dir
