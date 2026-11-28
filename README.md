@@ -42,6 +42,4 @@ solar_system_project/
 │   ├── neptune.bmp
 │   ├── moon.bmp
 │   └── saturn_ring.bmp
-└── docs/
-    └── project_tree.png
 ```
